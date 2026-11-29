@@ -1,6 +1,0 @@
-total=40
-passed=19
-failed=12
-broken=9
-skipped=0
-unknown=0
