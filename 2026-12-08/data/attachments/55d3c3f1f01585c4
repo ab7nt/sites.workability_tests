@@ -1,0 +1,298 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Перейти к содержимому" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link "VEA — на главную" [disabled] [ref=e7]:
+          - img "VEA" [ref=e8]
+        - navigation "Основная навигация" [ref=e12]:
+          - button "Услуги" [ref=e14] [cursor=pointer]:
+            - text: Услуги
+            - img [ref=e15]
+          - link "О нас" [ref=e17] [cursor=pointer]:
+            - /url: /about
+          - link "Кейсы" [ref=e18] [cursor=pointer]:
+            - /url: /#cases
+        - generic [ref=e19]:
+          - link "info@vea.ru" [ref=e20] [cursor=pointer]:
+            - /url: mailto:info@vea.ru
+            - img [ref=e21]
+            - text: info@vea.ru
+          - generic [ref=e24]:
+            - link "Telegram" [ref=e25] [cursor=pointer]:
+              - /url: https://t.me/printrobot
+              - img [ref=e26]
+            - link "WhatsApp" [ref=e29] [cursor=pointer]:
+              - /url: https://api.whatsapp.com/send?phone=79166706241
+              - img [ref=e30]
+          - button "Оставить заявку" [ref=e33] [cursor=pointer]
+      - generic:
+        - generic:
+          - 'link "01 Аутсорс-разработка Разработка для бизнеса: CRM, ERP и другие корпоративные системы автоматизации."':
+            - /url: /autsors-razrabotka
+            - generic:
+              - img
+              - generic: "01"
+            - generic: Аутсорс-разработка
+            - generic: "Разработка для бизнеса: CRM, ERP и другие корпоративные системы автоматизации."
+            - img
+          - 'link "02 Удаленные рабочие места (VDI) Удаленный доступ к компьютерам с мощными GPU и пакетом инструментов: AutoDesk, Blender."':
+            - /url: /gpu
+            - generic:
+              - img
+              - generic: "02"
+            - generic: Удаленные рабочие места (VDI)
+            - generic: "Удаленный доступ к компьютерам с мощными GPU и пакетом инструментов: AutoDesk, Blender."
+            - img
+          - link "03 Аутстаффинг специалистов Аренда команды профессионалов в сфере ИТ для целей вашего бизнеса.":
+            - /url: /staffing
+            - generic:
+              - img
+              - generic: "03"
+            - generic: Аутстаффинг специалистов
+            - generic: Аренда команды профессионалов в сфере ИТ для целей вашего бизнеса.
+            - img
+          - link "04 Быстрая разработка MVP Мобильное приложение на no-code и low-code инструментов для проверки ваших гипотез.":
+            - /url: /mvp
+            - generic:
+              - img
+              - generic: "04"
+            - generic: Быстрая разработка MVP
+            - generic: Мобильное приложение на no-code и low-code инструментов для проверки ваших гипотез.
+            - img
+          - link "05 Аппаратное программирование Разработка и программирование аппаратных частей под заказ.":
+            - /url: /apparatnoe-programmirovanie
+            - generic:
+              - img
+              - generic: "05"
+            - generic: Аппаратное программирование
+            - generic: Разработка и программирование аппаратных частей под заказ.
+            - img
+          - link "06 Интеграция Битрикс24 Услуги по настройке и интеграции Битрикс24 любого уровня сложности.":
+            - /url: /integracziya-bitriks24
+            - generic:
+              - img
+              - generic: "06"
+            - generic: Интеграция Битрикс24
+            - generic: Услуги по настройке и интеграции Битрикс24 любого уровня сложности.
+            - img
+          - link "07 ИИ-Ассистенты Умные помощники для сайта и Telegram — автоматизация лидов 24/7":
+            - /url: /ai-agents
+            - generic:
+              - img
+              - generic: "07"
+            - generic: ИИ-Ассистенты
+            - generic: Умные помощники для сайта и Telegram — автоматизация лидов 24/7
+            - img
+          - link "08 Системная интеграция Импортозамещение, инженерные системы, мультимедиа и ИТ-инфраструктура под ключ.":
+            - /url: /sistemnaya-integraciya
+            - generic:
+              - img
+              - generic: "08"
+            - generic: Системная интеграция
+            - generic: Импортозамещение, инженерные системы, мультимедиа и ИТ-инфраструктура под ключ.
+            - img
+          - link "09 Кибербезопасность Стратегия защиты информации, аттестация и оценка защищённости инфраструктуры.":
+            - /url: /kiberbezopasnost
+            - generic:
+              - img
+              - generic: "09"
+            - generic: Кибербезопасность
+            - generic: Стратегия защиты информации, аттестация и оценка защищённости инфраструктуры.
+            - img
+          - link "10 Внедрение ИИ Инициативы по ИИ для оптимизации бизнес-процессов и цифровой трансформации.":
+            - /url: /vnedrenie-ii
+            - generic:
+              - img
+              - generic: "10"
+            - generic: Внедрение ИИ
+            - generic: Инициативы по ИИ для оптимизации бизнес-процессов и цифровой трансформации.
+            - img
+    - main [ref=e34]:
+      - generic [ref=e35]:
+        - region "Продукты компании" [ref=e37]:
+          - generic [ref=e38]:
+            - button "Остановить видео" [ref=e42] [cursor=pointer]:
+              - img [ref=e43]
+            - generic [ref=e46]:
+              - paragraph [ref=e48]: система управления, отслеживания и отпимизации цепи поставок внутри сети предприятий
+              - generic [ref=e49]:
+                - paragraph [ref=e50]: 01 / 02
+                - generic [ref=e51]:
+                  - button "Предыдущий слайд" [ref=e52] [cursor=pointer]:
+                    - img [ref=e53]
+                  - button "Следующий слайд" [ref=e55] [cursor=pointer]:
+                    - img [ref=e56]
+          - generic [ref=e58]:
+            - button "Слайд 1 из 2" [ref=e59] [cursor=pointer]
+            - button "Слайд 2 из 2" [ref=e61] [cursor=pointer]
+        - heading "простые решения для сложных бизнес-задач" [level=1] [ref=e64]
+        - generic [ref=e65]:
+          - generic [ref=e67]:
+            - term [ref=e68]: 2,4k
+            - definition [ref=e69]: пользователей используют наши разработки
+          - generic [ref=e71]:
+            - term [ref=e72]: "23"
+            - definition [ref=e73]: продукта и решения разработано нами
+          - generic [ref=e75]:
+            - term [ref=e76]: 38%
+            - definition [ref=e77]: в среднем составляет прирост выручки компаний
+        - generic [ref=e78]:
+          - heading "нашими продуктами и решениями уже пользуются" [level=2] [ref=e80]
+          - generic [ref=e81]:
+            - article [ref=e83]:
+              - heading "система по управлению полиграфическим бизнесом" [level=3] [ref=e84]
+              - list [ref=e85]:
+                - listitem [ref=e86]: CRM
+                - listitem [ref=e87]: ERP
+                - listitem [ref=e88]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e89]: СКЛАД
+                - listitem [ref=e90]: БУХГАЛТЕРИЯ
+                - listitem [ref=e91]: КАЛЬКУЛЯТОР
+            - article [ref=e94]:
+              - heading "платформа для миграции проектов на no-code" [level=3] [ref=e95]
+              - list [ref=e96]:
+                - listitem [ref=e97]: SP-API
+                - listitem [ref=e98]: AWS
+                - listitem [ref=e99]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e100]: СКЛАД
+                - listitem [ref=e101]: БУХГАЛТЕРИЯ
+                - listitem [ref=e102]: КАЛЬКУЛЯТОР
+            - article [ref=e105]:
+              - heading "Платформа для управления складом" [level=3] [ref=e106]
+              - list [ref=e107]:
+                - listitem [ref=e108]: CRM
+                - listitem [ref=e109]: ERP
+                - listitem [ref=e110]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e111]: СКЛАД
+                - listitem [ref=e112]: БУХГАЛТЕРИЯ
+                - listitem [ref=e113]: КАЛЬКУЛЯТОР
+            - article [ref=e116]:
+              - heading "Интеграция с amazon seller center Управления заказами" [level=3] [ref=e117]
+              - list [ref=e118]:
+                - listitem [ref=e119]: CRM
+                - listitem [ref=e120]: ERP
+                - listitem [ref=e121]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e122]: СКЛАД
+                - listitem [ref=e123]: БУХГАЛТЕРИЯ
+                - listitem [ref=e124]: КАЛЬКУЛЯТОР
+          - generic [ref=e127]:
+            - paragraph [ref=e128]: 20+ закрытых проектов, позволяющие нам заявлять , что у нас есть достаточный опыт по созданию продуктов с нуля и полному их сопровождению от идеи до реализации
+            - list [ref=e129]:
+              - listitem [ref=e130]: ФИНТЕХ
+              - listitem [ref=e131]: АГРОТЕХ
+              - listitem [ref=e132]: МЕДТЕХ
+              - listitem [ref=e133]: ЭДТЕХ
+              - listitem [ref=e134]: ПРОПТЕХ
+              - listitem [ref=e135]: ЛЕГАЛТЕХ
+              - listitem [ref=e136]: ГРИНТЕХ
+              - listitem [ref=e137]: БИОТЕХ
+          - generic [ref=e140]:
+            - generic [ref=e141]:
+              - heading "Связаться с нами" [level=2] [ref=e142]
+              - paragraph [ref=e143]: Свяжитесь с нами и поделитесь о задачах и проблемах вашей компании. Наши менеджеры и аналитики найдут оптимальное решение.
+            - button "Оставить заявку" [ref=e144] [cursor=pointer]:
+              - text: Оставить заявку
+              - img [ref=e145]
+        - generic [ref=e147]:
+          - heading "Кейсы" [level=2] [ref=e148]
+          - generic [ref=e149]:
+            - generic [ref=e150]:
+              - generic [ref=e151]: Поиск по отраслям и проектам
+              - searchbox "Поиск по отраслям и проектам" [ref=e152]
+              - paragraph [ref=e153]: "Отраслей: 17"
+            - generic [ref=e155]:
+              - article [ref=e156]:
+                - heading "Логистика и транспорт" [level=3] [ref=e157]
+                - list [ref=e158]:
+                  - listitem [ref=e159]: Логистическая компания — Маршрутизация грузов и управление транспортными средствами
+                  - listitem [ref=e161]: Железнодорожная компания — Планирование и отслеживание движения поездов
+              - article [ref=e163]:
+                - heading "Производство" [level=3] [ref=e164]
+                - list [ref=e165]:
+                  - listitem [ref=e166]: Автомобильная компания — Управление производственным процессом и инвентаризацией запчастей
+                  - listitem [ref=e168]: Производитель пищевых продуктов — Планирование производства и учет сырья
+              - article [ref=e170]:
+                - heading "Розничная торговля" [level=3] [ref=e171]
+                - list [ref=e172]:
+                  - listitem [ref=e173]: Сеть магазинов одежды — Управление запасами и заказами
+                  - listitem [ref=e175]: Супермаркет — Мониторинг продаж и управление ценами
+            - navigation "Страницы кейсов" [ref=e177]:
+              - button "Страница кейсов 1" [ref=e178]: "1"
+              - button "Страница кейсов 2" [ref=e179]: "2"
+              - button "Страница кейсов 3" [ref=e180]: "3"
+              - button "Страница кейсов 4" [ref=e181]: "4"
+              - button "Страница кейсов 5" [ref=e182]: "5"
+              - button "Страница кейсов 6" [ref=e183]: "6"
+    - contentinfo [ref=e184]:
+      - generic [ref=e185]:
+        - generic [ref=e186]:
+          - generic [ref=e187]:
+            - link "VEA — на главную" [disabled] [ref=e188]:
+              - img "VEA" [ref=e189]
+            - paragraph [ref=e193]: Разработка программного обеспечения и приложений на заказ
+            - paragraph [ref=e194]: г. Москва, ул. Орджоникидзе, 11с1А, подъезд 29
+          - navigation "Услуги" [ref=e195]:
+            - paragraph [ref=e196]: Услуги
+            - list [ref=e197]:
+              - listitem [ref=e198]:
+                - link "Аутсорс-разработка" [ref=e199] [cursor=pointer]:
+                  - /url: /autsors-razrabotka
+              - listitem [ref=e200]:
+                - link "Удаленные рабочие места (VDI)" [ref=e201] [cursor=pointer]:
+                  - /url: /gpu
+              - listitem [ref=e202]:
+                - link "Аутстаффинг специалистов" [ref=e203] [cursor=pointer]:
+                  - /url: /staffing
+              - listitem [ref=e204]:
+                - link "Быстрая разработка MVP" [ref=e205] [cursor=pointer]:
+                  - /url: /mvp
+              - listitem [ref=e206]:
+                - link "Аппаратное программирование" [ref=e207] [cursor=pointer]:
+                  - /url: /apparatnoe-programmirovanie
+              - listitem [ref=e208]:
+                - link "Интеграция Битрикс24" [ref=e209] [cursor=pointer]:
+                  - /url: /integracziya-bitriks24
+              - listitem [ref=e210]:
+                - link "ИИ-Ассистенты" [ref=e211] [cursor=pointer]:
+                  - /url: /ai-agents
+              - listitem [ref=e212]:
+                - link "Системная интеграция" [ref=e213] [cursor=pointer]:
+                  - /url: /sistemnaya-integraciya
+              - listitem [ref=e214]:
+                - link "Кибербезопасность" [ref=e215] [cursor=pointer]:
+                  - /url: /kiberbezopasnost
+              - listitem [ref=e216]:
+                - link "Внедрение ИИ" [ref=e217] [cursor=pointer]:
+                  - /url: /vnedrenie-ii
+          - navigation "Компания" [ref=e218]:
+            - paragraph [ref=e219]: Компания
+            - list [ref=e220]:
+              - listitem [ref=e221]:
+                - link "О нас" [ref=e222] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e223]:
+                - link "Кейсы" [ref=e224] [cursor=pointer]:
+                  - /url: /#cases
+              - listitem [ref=e225]:
+                - link "Политика обработки данных" [ref=e226] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e227]:
+                - link "info@vea.ru" [ref=e228] [cursor=pointer]:
+                  - /url: mailto:info@vea.ru
+              - listitem [ref=e229]:
+                - link "+7 (495) 128-54-18" [ref=e230] [cursor=pointer]:
+                  - /url: tel:+74951285418
+        - paragraph [ref=e232]: © 2017—2026 ООО "ВЕА Интернейшел компани рус". Все права защищены.
+    - region "Уведомление об использовании файлов cookie" [ref=e233]:
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - paragraph [ref=e236]: Файлы cookie
+          - paragraph [ref=e237]: Мы используем файлы cookie, чтобы сайт работал корректно и пользоваться им было удобно. Оставаясь на сайте, вы соглашаетесь с их использованием.
+        - button "Принять" [ref=e238] [cursor=pointer]
+  - alert [ref=e239]
+```
