@@ -1,9 +1,6 @@
 ﻿name: Sites workability checking with Allure report on GitHub Pages
 
 on:
-    schedule:
-        # GitHub Actions schedule uses UTC. 02:15 UTC = 05:15 Moscow time.
-        - cron: "15 2 * * *"
     workflow_dispatch:
         inputs:
             grep:
