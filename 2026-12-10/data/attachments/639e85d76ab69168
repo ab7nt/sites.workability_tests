@@ -1,0 +1,199 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Перейти к содержимому" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=e5]:
+      - generic [ref=e6]:
+        - link "VEA — на главную" [disabled] [ref=e7]:
+          - img "VEA" [ref=e8]
+        - button "Открыть меню" [ref=e13] [cursor=pointer]:
+          - img [ref=e14]
+    - main [ref=e16]:
+      - generic [ref=e17]:
+        - region "Продукты компании" [ref=e19]:
+          - generic [ref=e20]:
+            - button "Остановить видео" [ref=e24] [cursor=pointer]:
+              - img [ref=e25]
+            - generic [ref=e28]:
+              - paragraph [ref=e30]: система управления, отслеживания и отпимизации цепи поставок внутри сети предприятий
+              - generic [ref=e31]:
+                - paragraph [ref=e32]: 01 / 02
+                - generic [ref=e33]:
+                  - button "Предыдущий слайд" [ref=e34] [cursor=pointer]:
+                    - img [ref=e35]
+                  - button "Следующий слайд" [ref=e37] [cursor=pointer]:
+                    - img [ref=e38]
+          - generic [ref=e40]:
+            - button "Слайд 1 из 2" [ref=e41] [cursor=pointer]
+            - button "Слайд 2 из 2" [ref=e43] [cursor=pointer]
+        - heading "простые решения для сложных бизнес-задач" [level=1] [ref=e46]
+        - generic [ref=e47]:
+          - generic [ref=e49]:
+            - term [ref=e50]: 2,4k
+            - definition [ref=e51]: пользователей используют наши разработки
+          - generic [ref=e53]:
+            - term [ref=e54]: "23"
+            - definition [ref=e55]: продукта и решения разработано нами
+          - generic [ref=e57]:
+            - term [ref=e58]: 38%
+            - definition [ref=e59]: в среднем составляет прирост выручки компаний
+        - generic [ref=e60]:
+          - heading "нашими продуктами и решениями уже пользуются" [level=2] [ref=e62]
+          - generic [ref=e63]:
+            - article [ref=e65]:
+              - heading "система по управлению полиграфическим бизнесом" [level=3] [ref=e66]
+              - list [ref=e67]:
+                - listitem [ref=e68]: CRM
+                - listitem [ref=e69]: ERP
+                - listitem [ref=e70]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e71]: СКЛАД
+                - listitem [ref=e72]: БУХГАЛТЕРИЯ
+                - listitem [ref=e73]: КАЛЬКУЛЯТОР
+            - article [ref=e76]:
+              - heading "платформа для миграции проектов на no-code" [level=3] [ref=e77]
+              - list [ref=e78]:
+                - listitem [ref=e79]: SP-API
+                - listitem [ref=e80]: AWS
+                - listitem [ref=e81]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e82]: СКЛАД
+                - listitem [ref=e83]: БУХГАЛТЕРИЯ
+                - listitem [ref=e84]: КАЛЬКУЛЯТОР
+            - article [ref=e87]:
+              - heading "Платформа для управления складом" [level=3] [ref=e88]
+              - list [ref=e89]:
+                - listitem [ref=e90]: CRM
+                - listitem [ref=e91]: ERP
+                - listitem [ref=e92]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e93]: СКЛАД
+                - listitem [ref=e94]: БУХГАЛТЕРИЯ
+                - listitem [ref=e95]: КАЛЬКУЛЯТОР
+            - article [ref=e98]:
+              - heading "Интеграция с amazon seller center Управления заказами" [level=3] [ref=e99]
+              - list [ref=e100]:
+                - listitem [ref=e101]: CRM
+                - listitem [ref=e102]: ERP
+                - listitem [ref=e103]: ОНЛАЙН-КАССЫ
+                - listitem [ref=e104]: СКЛАД
+                - listitem [ref=e105]: БУХГАЛТЕРИЯ
+                - listitem [ref=e106]: КАЛЬКУЛЯТОР
+          - generic [ref=e109]:
+            - paragraph [ref=e110]: 20+ закрытых проектов, позволяющие нам заявлять , что у нас есть достаточный опыт по созданию продуктов с нуля и полному их сопровождению от идеи до реализации
+            - list [ref=e111]:
+              - listitem [ref=e112]: ФИНТЕХ
+              - listitem [ref=e113]: АГРОТЕХ
+              - listitem [ref=e114]: МЕДТЕХ
+              - listitem [ref=e115]: ЭДТЕХ
+              - listitem [ref=e116]: ПРОПТЕХ
+              - listitem [ref=e117]: ЛЕГАЛТЕХ
+              - listitem [ref=e118]: ГРИНТЕХ
+              - listitem [ref=e119]: БИОТЕХ
+          - generic [ref=e122]:
+            - generic [ref=e123]:
+              - heading "Связаться с нами" [level=2] [ref=e124]
+              - paragraph [ref=e125]: Свяжитесь с нами и поделитесь о задачах и проблемах вашей компании. Наши менеджеры и аналитики найдут оптимальное решение.
+            - button "Оставить заявку" [ref=e126] [cursor=pointer]:
+              - text: Оставить заявку
+              - img [ref=e127]
+        - generic [ref=e129]:
+          - heading "Кейсы" [level=2] [ref=e130]
+          - generic [ref=e131]:
+            - generic [ref=e132]:
+              - generic [ref=e133]: Поиск по отраслям и проектам
+              - searchbox "Поиск по отраслям и проектам" [ref=e134]
+              - paragraph [ref=e135]: "Отраслей: 17"
+            - generic [ref=e137]:
+              - article [ref=e138]:
+                - heading "Логистика и транспорт" [level=3] [ref=e139]
+                - list [ref=e140]:
+                  - listitem [ref=e141]: Логистическая компания — Маршрутизация грузов и управление транспортными средствами
+                  - listitem [ref=e143]: Железнодорожная компания — Планирование и отслеживание движения поездов
+              - article [ref=e145]:
+                - heading "Производство" [level=3] [ref=e146]
+                - list [ref=e147]:
+                  - listitem [ref=e148]: Автомобильная компания — Управление производственным процессом и инвентаризацией запчастей
+                  - listitem [ref=e150]: Производитель пищевых продуктов — Планирование производства и учет сырья
+              - article [ref=e152]:
+                - heading "Розничная торговля" [level=3] [ref=e153]
+                - list [ref=e154]:
+                  - listitem [ref=e155]: Сеть магазинов одежды — Управление запасами и заказами
+                  - listitem [ref=e157]: Супермаркет — Мониторинг продаж и управление ценами
+            - navigation "Страницы кейсов" [ref=e159]:
+              - button "Страница кейсов 1" [ref=e160]: "1"
+              - button "Страница кейсов 2" [ref=e161]: "2"
+              - button "Страница кейсов 3" [ref=e162]: "3"
+              - button "Страница кейсов 4" [ref=e163]: "4"
+              - button "Страница кейсов 5" [ref=e164]: "5"
+              - button "Страница кейсов 6" [ref=e165]: "6"
+    - contentinfo [ref=e166]:
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - generic [ref=e169]:
+            - link "VEA — на главную" [disabled] [ref=e170]:
+              - img "VEA" [ref=e171]
+            - paragraph [ref=e175]: Разработка программного обеспечения и приложений на заказ
+            - paragraph [ref=e176]: г. Москва, ул. Орджоникидзе, 11с1А, подъезд 29
+          - navigation "Услуги" [ref=e177]:
+            - paragraph [ref=e178]: Услуги
+            - list [ref=e179]:
+              - listitem [ref=e180]:
+                - link "Аутсорс-разработка" [ref=e181] [cursor=pointer]:
+                  - /url: /autsors-razrabotka
+              - listitem [ref=e182]:
+                - link "Удаленные рабочие места (VDI)" [ref=e183] [cursor=pointer]:
+                  - /url: /gpu
+              - listitem [ref=e184]:
+                - link "Аутстаффинг специалистов" [ref=e185] [cursor=pointer]:
+                  - /url: /staffing
+              - listitem [ref=e186]:
+                - link "Быстрая разработка MVP" [ref=e187] [cursor=pointer]:
+                  - /url: /mvp
+              - listitem [ref=e188]:
+                - link "Аппаратное программирование" [ref=e189] [cursor=pointer]:
+                  - /url: /apparatnoe-programmirovanie
+              - listitem [ref=e190]:
+                - link "Интеграция Битрикс24" [ref=e191] [cursor=pointer]:
+                  - /url: /integracziya-bitriks24
+              - listitem [ref=e192]:
+                - link "ИИ-Ассистенты" [ref=e193] [cursor=pointer]:
+                  - /url: /ai-agents
+              - listitem [ref=e194]:
+                - link "Системная интеграция" [ref=e195] [cursor=pointer]:
+                  - /url: /sistemnaya-integraciya
+              - listitem [ref=e196]:
+                - link "Кибербезопасность" [ref=e197] [cursor=pointer]:
+                  - /url: /kiberbezopasnost
+              - listitem [ref=e198]:
+                - link "Внедрение ИИ" [ref=e199] [cursor=pointer]:
+                  - /url: /vnedrenie-ii
+          - navigation "Компания" [ref=e200]:
+            - paragraph [ref=e201]: Компания
+            - list [ref=e202]:
+              - listitem [ref=e203]:
+                - link "О нас" [ref=e204] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e205]:
+                - link "Кейсы" [ref=e206] [cursor=pointer]:
+                  - /url: /#cases
+              - listitem [ref=e207]:
+                - link "Политика обработки данных" [ref=e208] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e209]:
+                - link "info@vea.ru" [ref=e210] [cursor=pointer]:
+                  - /url: mailto:info@vea.ru
+              - listitem [ref=e211]:
+                - link "+7 (495) 128-54-18" [ref=e212] [cursor=pointer]:
+                  - /url: tel:+74951285418
+        - paragraph [ref=e214]: © 2017—2026 ООО "ВЕА Интернейшел компани рус". Все права защищены.
+    - generic:
+      - button "Заказать разработку"
+    - region "Уведомление об использовании файлов cookie" [ref=e215]:
+      - generic [ref=e216]:
+        - generic [ref=e217]:
+          - paragraph [ref=e218]: Файлы cookie
+          - paragraph [ref=e219]: Мы используем файлы cookie, чтобы сайт работал корректно и пользоваться им было удобно. Оставаясь на сайте, вы соглашаетесь с их использованием.
+        - button "Принять" [ref=e220] [cursor=pointer]
+  - alert [ref=e221]
+```
